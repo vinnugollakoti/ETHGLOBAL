@@ -1,0 +1,763 @@
+{
+	"info": {
+		"_postman_id": "9d4ca4fa-83ef-4e85-b5eb-096a8e489e63",
+		"name": "ethglobal",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "24871437"
+	},
+	"item": [
+		{
+			"name": "balance_details",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json"
+					},
+					{
+						"key": "Authorization",
+						"value": "Bearer <token>"
+					}
+				],
+				"url": {
+					"raw": "https://token-api.thegraph.com/balances/evm/0x2a0c0dbecc7e4d658f48e01e3fa353f44050c208",
+					"protocol": "https",
+					"host": [
+						"token-api",
+						"thegraph",
+						"com"
+					],
+					"path": [
+						"balances",
+						"evm",
+						"0x2a0c0dbecc7e4d658f48e01e3fa353f44050c208"
+					]
+				},
+				"description": "Generated from cURL: curl --request GET \\\n  --url https://token-api.thegraph.com/balances/evm/0x2a0c0dbecc7e4d658f48e01e3fa353f44050c208 \\\n  --header 'Accept: application/json' \\\n  --header 'Authorization: Bearer <token>'"
+			},
+			"response": [
+				{
+					"name": "https://token-api.thegraph.com/balances/evm/0x2a0c0dbecc7e4d658f48e01e3fa353f44050c208",
+					"originalRequest": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "application/json"
+							},
+							{
+								"key": "Authorization",
+								"value": "eyJhbGciOiJLTVNFUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTQ5NTU5MTAsImp0aSI6IjQ5MzBjN2E3LWE1ZDUtNGNlNi1hMDY1LWQ1ZjIwZWM4NzI4NiIsImlhdCI6MTc1ODk1NTkxMCwiaXNzIjoiZGZ1c2UuaW8iLCJzdWIiOiIwbW9zeWIzZTU1NzdhMzIxMTc2MGIiLCJ2IjoyLCJha2kiOiJjYjllNDc4NmYyNTk2MjhkNmY0MmFiMmMwOTY4NzZkZTAxNzJlMzU2MjVhNTg0YTYxM2YyNWQ2MGU0ZDc5OGRjIiwidWlkIjoiMG1vc3liM2U1NTc3YTMyMTE3NjBiIiwic3Vic3RyZWFtc19wbGFuX3RpZXIiOiJGUkVFIiwiY2ZnIjp7IlNVQlNUUkVBTVNfTUFYX1JFUVVFU1RTIjoiMiIsIlNVQlNUUkVBTVNfUEFSQUxMRUxfSk9CUyI6IjUiLCJTVUJTVFJFQU1TX1BBUkFMTEVMX1dPUktFUlMiOiI1In19.uBf7zdorCO_yTVEpujMPILy-TEUgb5cBgdRyXRhkupOKwAF83kjt3PS_u8yDpqXTxlMhvRJQ4jphnZfGdsLhHg"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://token-api.thegraph.com/balances/evm/0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f",
+							"protocol": "https",
+							"host": [
+								"token-api",
+								"thegraph",
+								"com"
+							],
+							"path": [
+								"balances",
+								"evm",
+								"0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "content-length",
+							"value": "708"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "date",
+							"value": "Sat, 27 Sep 2025 18:14:12 GMT"
+						},
+						{
+							"key": "via",
+							"value": "1.1 Caddy"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"data\": [\n        {\n            \"block_num\": 22012437,\n            \"last_balance_update\": \"2025-03-09 22:56:47\",\n            \"contract\": \"0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48\",\n            \"amount\": \"5620000\",\n            \"value\": 5.62,\n            \"name\": \"USD//C\",\n            \"symbol\": \"USDC\",\n            \"decimals\": 6,\n            \"network_id\": \"mainnet\"\n        },\n        {\n            \"block_num\": 22012437,\n            \"last_balance_update\": \"2025-03-09 22:56:47\",\n            \"contract\": \"0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48\",\n            \"amount\": \"5620000\",\n            \"value\": 5620000,\n            \"name\": \"USD//C\",\n            \"symbol\": \"USDC\",\n            \"decimals\": 6,\n            \"network_id\": \"mainnet\"\n        }\n    ],\n    \"statistics\": {\n        \"bytes_read\": 107064947,\n        \"rows_read\": 1358606,\n        \"elapsed\": 0.088140127\n    },\n    \"pagination\": {\n        \"previous_page\": 1,\n        \"current_page\": 1,\n        \"next_page\": 1,\n        \"total_pages\": 1\n    },\n    \"results\": 2,\n    \"total_results\": 2,\n    \"request_time\": \"2025-09-27T18:14:12.150Z\",\n    \"duration_ms\": 94\n}"
+				}
+			]
+		},
+		{
+			"name": "balance_details_base",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "eyJhbGciOiJLTVNFUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTQ5NTU5MTAsImp0aSI6IjQ5MzBjN2E3LWE1ZDUtNGNlNi1hMDY1LWQ1ZjIwZWM4NzI4NiIsImlhdCI6MTc1ODk1NTkxMCwiaXNzIjoiZGZ1c2UuaW8iLCJzdWIiOiIwbW9zeWIzZTU1NzdhMzIxMTc2MGIiLCJ2IjoyLCJha2kiOiJjYjllNDc4NmYyNTk2MjhkNmY0MmFiMmMwOTY4NzZkZTAxNzJlMzU2MjVhNTg0YTYxM2YyNWQ2MGU0ZDc5OGRjIiwidWlkIjoiMG1vc3liM2U1NTc3YTMyMTE3NjBiIiwic3Vic3RyZWFtc19wbGFuX3RpZXIiOiJGUkVFIiwiY2ZnIjp7IlNVQlNUUkVBTVNfTUFYX1JFUVVFU1RTIjoiMiIsIlNVQlNUUkVBTVNfUEFSQUxMRUxfSk9CUyI6IjUiLCJTVUJTVFJFQU1TX1BBUkFMTEVMX1dPUktFUlMiOiI1In19.uBf7zdorCO_yTVEpujMPILy-TEUgb5cBgdRyXRhkupOKwAF83kjt3PS_u8yDpqXTxlMhvRJQ4jphnZfGdsLhHg"
+					}
+				],
+				"url": {
+					"raw": "https://token-api.thegraph.com/balances/evm/0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f?network_id=base&limit=100&page=1",
+					"protocol": "https",
+					"host": [
+						"token-api",
+						"thegraph",
+						"com"
+					],
+					"path": [
+						"balances",
+						"evm",
+						"0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f"
+					],
+					"query": [
+						{
+							"key": "network_id",
+							"value": "base"
+						},
+						{
+							"key": "limit",
+							"value": "100"
+						},
+						{
+							"key": "page",
+							"value": "1"
+						}
+					]
+				},
+				"description": "Generated from cURL: curl --request GET \\\n  --url 'https://token-api.thegraph.com/balances/evm/{address}?network_id=base&limit=10&page=1' \\\n  --header 'Authorization: Bearer 0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f'"
+			},
+			"response": [
+				{
+					"name": "balance_details_base",
+					"originalRequest": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "eyJhbGciOiJLTVNFUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTQ5NTU5MTAsImp0aSI6IjQ5MzBjN2E3LWE1ZDUtNGNlNi1hMDY1LWQ1ZjIwZWM4NzI4NiIsImlhdCI6MTc1ODk1NTkxMCwiaXNzIjoiZGZ1c2UuaW8iLCJzdWIiOiIwbW9zeWIzZTU1NzdhMzIxMTc2MGIiLCJ2IjoyLCJha2kiOiJjYjllNDc4NmYyNTk2MjhkNmY0MmFiMmMwOTY4NzZkZTAxNzJlMzU2MjVhNTg0YTYxM2YyNWQ2MGU0ZDc5OGRjIiwidWlkIjoiMG1vc3liM2U1NTc3YTMyMTE3NjBiIiwic3Vic3RyZWFtc19wbGFuX3RpZXIiOiJGUkVFIiwiY2ZnIjp7IlNVQlNUUkVBTVNfTUFYX1JFUVVFU1RTIjoiMiIsIlNVQlNUUkVBTVNfUEFSQUxMRUxfSk9CUyI6IjUiLCJTVUJTVFJFQU1TX1BBUkFMTEVMX1dPUktFUlMiOiI1In19.uBf7zdorCO_yTVEpujMPILy-TEUgb5cBgdRyXRhkupOKwAF83kjt3PS_u8yDpqXTxlMhvRJQ4jphnZfGdsLhHg"
+							}
+						],
+						"url": {
+							"raw": "https://token-api.thegraph.com/balances/evm/0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f?network_id=base&limit=100&page=1",
+							"protocol": "https",
+							"host": [
+								"token-api",
+								"thegraph",
+								"com"
+							],
+							"path": [
+								"balances",
+								"evm",
+								"0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f"
+							],
+							"query": [
+								{
+									"key": "network_id",
+									"value": "base"
+								},
+								{
+									"key": "limit",
+									"value": "100"
+								},
+								{
+									"key": "page",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "content-length",
+							"value": "508"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "date",
+							"value": "Sat, 27 Sep 2025 18:14:02 GMT"
+						},
+						{
+							"key": "via",
+							"value": "1.1 Caddy"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"data\": [\n        {\n            \"block_num\": 34677290,\n            \"last_balance_update\": \"2025-08-25 17:45:27\",\n            \"contract\": \"0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\",\n            \"amount\": \"1330207153037381\",\n            \"value\": 0.001330207153037381,\n            \"name\": \"Ethereum\",\n            \"symbol\": \"ETH\",\n            \"decimals\": 18,\n            \"network_id\": \"base\"\n        }\n    ],\n    \"statistics\": {\n        \"bytes_read\": 939996676,\n        \"rows_read\": 11004353,\n        \"elapsed\": 0.336212471\n    },\n    \"pagination\": {\n        \"previous_page\": 1,\n        \"current_page\": 1,\n        \"next_page\": 1,\n        \"total_pages\": 1\n    },\n    \"results\": 1,\n    \"total_results\": 1,\n    \"request_time\": \"2025-09-27T18:14:02.730Z\",\n    \"duration_ms\": 342\n}"
+				}
+			]
+		},
+		{
+			"name": "balance_history",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJLTVNFUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTQ5NTU5MTAsImp0aSI6IjQ5MzBjN2E3LWE1ZDUtNGNlNi1hMDY1LWQ1ZjIwZWM4NzI4NiIsImlhdCI6MTc1ODk1NTkxMCwiaXNzIjoiZGZ1c2UuaW8iLCJzdWIiOiIwbW9zeWIzZTU1NzdhMzIxMTc2MGIiLCJ2IjoyLCJha2kiOiJjYjllNDc4NmYyNTk2MjhkNmY0MmFiMmMwOTY4NzZkZTAxNzJlMzU2MjVhNTg0YTYxM2YyNWQ2MGU0ZDc5OGRjIiwidWlkIjoiMG1vc3liM2U1NTc3YTMyMTE3NjBiIiwic3Vic3RyZWFtc19wbGFuX3RpZXIiOiJGUkVFIiwiY2ZnIjp7IlNVQlNUUkVBTVNfTUFYX1JFUVVFU1RTIjoiMiIsIlNVQlNUUkVBTVNfUEFSQUxMRUxfSk9CUyI6IjUiLCJTVUJTVFJFQU1TX1BBUkFMTEVMX1dPUktFUlMiOiI1In19.uBf7zdorCO_yTVEpujMPILy-TEUgb5cBgdRyXRhkupOKwAF83kjt3PS_u8yDpqXTxlMhvRJQ4jphnZfGdsLhHg"
+					}
+				],
+				"url": {
+					"raw": "https://token-api.thegraph.com/historical/balances/evm/0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f?network_id=mainnet&startTime=1735689600&endTime=9999999999&limit=10&page=1",
+					"protocol": "https",
+					"host": [
+						"token-api",
+						"thegraph",
+						"com"
+					],
+					"path": [
+						"historical",
+						"balances",
+						"evm",
+						"0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f"
+					],
+					"query": [
+						{
+							"key": "network_id",
+							"value": "mainnet"
+						},
+						{
+							"key": "startTime",
+							"value": "1735689600"
+						},
+						{
+							"key": "endTime",
+							"value": "9999999999"
+						},
+						{
+							"key": "limit",
+							"value": "10"
+						},
+						{
+							"key": "page",
+							"value": "1"
+						}
+					]
+				},
+				"description": "Generated from cURL: curl --request GET \\\n  --url 'https://token-api.thegraph.com/historical/balances/evm/0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f?network_id=mainnet&startTime=1735689600&endTime=9999999999&limit=10&page=1' \\\n  --header 'Authorization: Bearer eyJhbGciOiJLTVNFUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTQ5NTU5MTAsImp0aSI6IjQ5MzBjN2E3LWE1ZDUtNGNlNi1hMDY1LWQ1ZjIwZWM4NzI4NiIsImlhdCI6MTc1ODk1NTkxMCwiaXNzIjoiZGZ1c2UuaW8iLCJzdWIiOiIwbW9zeWIzZTU1NzdhMzIxMTc2MGIiLCJ2IjoyLCJha2kiOiJjYjllNDc4NmYyNTk2MjhkNmY0MmFiMmMwOTY4NzZkZTAxNzJlMzU2MjVhNTg0YTYxM2YyNWQ2MGU0ZDc5OGRjIiwidWlkIjoiMG1vc3liM2U1NTc3YTMyMTE3NjBiIiwic3Vic3RyZWFtc19wbGFuX3RpZXIiOiJGUkVFIiwiY2ZnIjp7IlNVQlNUUkVBTVNfTUFYX1JFUVVFU1RTIjoiMiIsIlNVQlNUUkVBTVNfUEFSQUxMRUxfSk9CUyI6IjUiLCJTVUJTVFJFQU1TX1BBUkFMTEVMX1dPUktFUlMiOiI1In19.uBf7zdorCO_yTVEpujMPILy-TEUgb5cBgdRyXRhkupOKwAF83kjt3PS_u8yDpqXTxlMhvRJQ4jphnZfGdsLhHg'"
+			},
+			"response": [
+				{
+					"name": "balance_history",
+					"originalRequest": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJLTVNFUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTQ5NTU5MTAsImp0aSI6IjQ5MzBjN2E3LWE1ZDUtNGNlNi1hMDY1LWQ1ZjIwZWM4NzI4NiIsImlhdCI6MTc1ODk1NTkxMCwiaXNzIjoiZGZ1c2UuaW8iLCJzdWIiOiIwbW9zeWIzZTU1NzdhMzIxMTc2MGIiLCJ2IjoyLCJha2kiOiJjYjllNDc4NmYyNTk2MjhkNmY0MmFiMmMwOTY4NzZkZTAxNzJlMzU2MjVhNTg0YTYxM2YyNWQ2MGU0ZDc5OGRjIiwidWlkIjoiMG1vc3liM2U1NTc3YTMyMTE3NjBiIiwic3Vic3RyZWFtc19wbGFuX3RpZXIiOiJGUkVFIiwiY2ZnIjp7IlNVQlNUUkVBTVNfTUFYX1JFUVVFU1RTIjoiMiIsIlNVQlNUUkVBTVNfUEFSQUxMRUxfSk9CUyI6IjUiLCJTVUJTVFJFQU1TX1BBUkFMTEVMX1dPUktFUlMiOiI1In19.uBf7zdorCO_yTVEpujMPILy-TEUgb5cBgdRyXRhkupOKwAF83kjt3PS_u8yDpqXTxlMhvRJQ4jphnZfGdsLhHg"
+							}
+						],
+						"url": {
+							"raw": "https://token-api.thegraph.com/historical/balances/evm/0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f?network_id=base&startTime=1735689600&endTime=9999999999&limit=10&page=1",
+							"protocol": "https",
+							"host": [
+								"token-api",
+								"thegraph",
+								"com"
+							],
+							"path": [
+								"historical",
+								"balances",
+								"evm",
+								"0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f"
+							],
+							"query": [
+								{
+									"key": "network_id",
+									"value": "base"
+								},
+								{
+									"key": "startTime",
+									"value": "1735689600"
+								},
+								{
+									"key": "endTime",
+									"value": "9999999999"
+								},
+								{
+									"key": "limit",
+									"value": "10"
+								},
+								{
+									"key": "page",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "content-length",
+							"value": "2418"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "date",
+							"value": "Sat, 27 Sep 2025 18:13:48 GMT"
+						},
+						{
+							"key": "via",
+							"value": "1.1 Caddy"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"data\": [\n        {\n            \"datetime\": \"2025-08-25 00:00:00\",\n            \"contract\": \"0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\",\n            \"name\": \"Ethereum\",\n            \"symbol\": \"ETH\",\n            \"decimals\": 18,\n            \"open\": 0.011330395739920065,\n            \"high\": 0.011330395739920065,\n            \"low\": 0.001330207153037381,\n            \"close\": 0.001330207153037381,\n            \"network_id\": \"base\"\n        },\n        {\n            \"datetime\": \"2025-03-07 00:00:00\",\n            \"contract\": \"0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\",\n            \"name\": \"Ethereum\",\n            \"symbol\": \"ETH\",\n            \"decimals\": 18,\n            \"open\": 0.007230395739920063,\n            \"high\": 0.007230395739920063,\n            \"low\": 0.007230395739920063,\n            \"close\": 0.007230395739920063,\n            \"network_id\": \"base\"\n        },\n        {\n            \"datetime\": \"2025-02-13 00:00:00\",\n            \"contract\": \"0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\",\n            \"name\": \"Ethereum\",\n            \"symbol\": \"ETH\",\n            \"decimals\": 18,\n            \"open\": 0.003230395739920063,\n            \"high\": 0.003230395739920063,\n            \"low\": 0.003230395739920063,\n            \"close\": 0.003230395739920063,\n            \"network_id\": \"base\"\n        },\n        {\n            \"datetime\": \"2025-02-03 00:00:00\",\n            \"contract\": \"0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\",\n            \"name\": \"Ethereum\",\n            \"symbol\": \"ETH\",\n            \"decimals\": 18,\n            \"open\": 0.004100788844447419,\n            \"high\": 0.004100788844447419,\n            \"low\": 0.000100395739920063,\n            \"close\": 0.000100395739920063,\n            \"network_id\": \"base\"\n        },\n        {\n            \"datetime\": \"2025-01-21 00:00:00\",\n            \"contract\": \"0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\",\n            \"name\": \"Ethereum\",\n            \"symbol\": \"ETH\",\n            \"decimals\": 18,\n            \"open\": 7.88844447419e-7,\n            \"high\": 7.88844447419e-7,\n            \"low\": 7.88844447419e-7,\n            \"close\": 7.88844447419e-7,\n            \"network_id\": \"base\"\n        },\n        {\n            \"datetime\": \"2025-01-21 00:00:00\",\n            \"contract\": \"0x833589fcd6edb6e08f4c7c32d4f71b54bda02913\",\n            \"name\": \"USD Coin\",\n            \"symbol\": \"USDC\",\n            \"decimals\": 6,\n            \"open\": 0,\n            \"high\": 0,\n            \"low\": 0,\n            \"close\": 0,\n            \"network_id\": \"base\"\n        },\n        {\n            \"datetime\": \"2025-01-20 00:00:00\",\n            \"contract\": \"0x833589fcd6edb6e08f4c7c32d4f71b54bda02913\",\n            \"name\": \"USD Coin\",\n            \"symbol\": \"USDC\",\n            \"decimals\": 6,\n            \"open\": 0,\n            \"high\": 0,\n            \"low\": 0,\n            \"close\": 0,\n            \"network_id\": \"base\"\n        },\n        {\n            \"datetime\": \"2025-01-20 00:00:00\",\n            \"contract\": \"0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\",\n            \"name\": \"Ethereum\",\n            \"symbol\": \"ETH\",\n            \"decimals\": 18,\n            \"open\": 0.001,\n            \"high\": 0.001,\n            \"low\": 0.001,\n            \"close\": 0.001,\n            \"network_id\": \"base\"\n        },\n        {\n            \"datetime\": \"2025-01-19 00:00:00\",\n            \"contract\": \"0x833589fcd6edb6e08f4c7c32d4f71b54bda02913\",\n            \"name\": \"USD Coin\",\n            \"symbol\": \"USDC\",\n            \"decimals\": 6,\n            \"open\": 666666670,\n            \"high\": 666666670,\n            \"low\": 666666670,\n            \"close\": 666666670,\n            \"network_id\": \"base\"\n        }\n    ],\n    \"statistics\": {\n        \"bytes_read\": 945573503,\n        \"rows_read\": 11139904,\n        \"elapsed\": 0.59260889\n    },\n    \"pagination\": {\n        \"previous_page\": 1,\n        \"current_page\": 1,\n        \"next_page\": 1,\n        \"total_pages\": 1\n    },\n    \"results\": 9,\n    \"total_results\": 9,\n    \"request_time\": \"2025-09-27T18:13:47.830Z\",\n    \"duration_ms\": 599\n}"
+				}
+			]
+		},
+		{
+			"name": "transfers_from",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJLTVNFUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTQ5NTU5MTAsImp0aSI6IjQ5MzBjN2E3LWE1ZDUtNGNlNi1hMDY1LWQ1ZjIwZWM4NzI4NiIsImlhdCI6MTc1ODk1NTkxMCwiaXNzIjoiZGZ1c2UuaW8iLCJzdWIiOiIwbW9zeWIzZTU1NzdhMzIxMTc2MGIiLCJ2IjoyLCJha2kiOiJjYjllNDc4NmYyNTk2MjhkNmY0MmFiMmMwOTY4NzZkZTAxNzJlMzU2MjVhNTg0YTYxM2YyNWQ2MGU0ZDc5OGRjIiwidWlkIjoiMG1vc3liM2U1NTc3YTMyMTE3NjBiIiwic3Vic3RyZWFtc19wbGFuX3RpZXIiOiJGUkVFIiwiY2ZnIjp7IlNVQlNUUkVBTVNfTUFYX1JFUVVFU1RTIjoiMiIsIlNVQlNUUkVBTVNfUEFSQUxMRUxfSk9CUyI6IjUiLCJTVUJTVFJFQU1TX1BBUkFMTEVMX1dPUktFUlMiOiI1In19.uBf7zdorCO_yTVEpujMPILy-TEUgb5cBgdRyXRhkupOKwAF83kjt3PS_u8yDpqXTxlMhvRJQ4jphnZfGdsLhHg"
+					}
+				],
+				"url": {
+					"raw": "https://token-api.thegraph.com/transfers/evm?network_id=base&startTime=1735689600&endTime=9999999999&orderBy=timestamp&orderDirection=desc&limit=10&page=1&to=0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f",
+					"protocol": "https",
+					"host": [
+						"token-api",
+						"thegraph",
+						"com"
+					],
+					"path": [
+						"transfers",
+						"evm"
+					],
+					"query": [
+						{
+							"key": "network_id",
+							"value": "base"
+						},
+						{
+							"key": "startTime",
+							"value": "1735689600"
+						},
+						{
+							"key": "endTime",
+							"value": "9999999999"
+						},
+						{
+							"key": "orderBy",
+							"value": "timestamp"
+						},
+						{
+							"key": "orderDirection",
+							"value": "desc"
+						},
+						{
+							"key": "limit",
+							"value": "10"
+						},
+						{
+							"key": "page",
+							"value": "1"
+						},
+						{
+							"key": "to",
+							"value": "0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f"
+						}
+					]
+				},
+				"description": "Generated from cURL: curl --request GET \\\n  --url 'https://token-api.thegraph.com/transfers/evm?network_id=base&startTime=1735689600&endTime=9999999999&orderBy=timestamp&orderDirection=desc&limit=10&page=1' \\\n  --header 'Authorization: Bearer eyJhbGciOiJLTVNFUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTQ5NTU5MTAsImp0aSI6IjQ5MzBjN2E3LWE1ZDUtNGNlNi1hMDY1LWQ1ZjIwZWM4NzI4NiIsImlhdCI6MTc1ODk1NTkxMCwiaXNzIjoiZGZ1c2UuaW8iLCJzdWIiOiIwbW9zeWIzZTU1NzdhMzIxMTc2MGIiLCJ2IjoyLCJha2kiOiJjYjllNDc4NmYyNTk2MjhkNmY0MmFiMmMwOTY4NzZkZTAxNzJlMzU2MjVhNTg0YTYxM2YyNWQ2MGU0ZDc5OGRjIiwidWlkIjoiMG1vc3liM2U1NTc3YTMyMTE3NjBiIiwic3Vic3RyZWFtc19wbGFuX3RpZXIiOiJGUkVFIiwiY2ZnIjp7IlNVQlNUUkVBTVNfTUFYX1JFUVVFU1RTIjoiMiIsIlNVQlNUUkVBTVNfUEFSQUxMRUxfSk9CUyI6IjUiLCJTVUJTVFJFQU1TX1BBUkFMTEVMX1dPUktFUlMiOiI1In19.uBf7zdorCO_yTVEpujMPILy-TEUgb5cBgdRyXRhkupOKwAF83kjt3PS_u8yDpqXTxlMhvRJQ4jphnZfGdsLhHg'"
+			},
+			"response": [
+				{
+					"name": "transfers_from",
+					"originalRequest": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJLTVNFUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTQ5NTU5MTAsImp0aSI6IjQ5MzBjN2E3LWE1ZDUtNGNlNi1hMDY1LWQ1ZjIwZWM4NzI4NiIsImlhdCI6MTc1ODk1NTkxMCwiaXNzIjoiZGZ1c2UuaW8iLCJzdWIiOiIwbW9zeWIzZTU1NzdhMzIxMTc2MGIiLCJ2IjoyLCJha2kiOiJjYjllNDc4NmYyNTk2MjhkNmY0MmFiMmMwOTY4NzZkZTAxNzJlMzU2MjVhNTg0YTYxM2YyNWQ2MGU0ZDc5OGRjIiwidWlkIjoiMG1vc3liM2U1NTc3YTMyMTE3NjBiIiwic3Vic3RyZWFtc19wbGFuX3RpZXIiOiJGUkVFIiwiY2ZnIjp7IlNVQlNUUkVBTVNfTUFYX1JFUVVFU1RTIjoiMiIsIlNVQlNUUkVBTVNfUEFSQUxMRUxfSk9CUyI6IjUiLCJTVUJTVFJFQU1TX1BBUkFMTEVMX1dPUktFUlMiOiI1In19.uBf7zdorCO_yTVEpujMPILy-TEUgb5cBgdRyXRhkupOKwAF83kjt3PS_u8yDpqXTxlMhvRJQ4jphnZfGdsLhHg"
+							}
+						],
+						"url": {
+							"raw": "https://token-api.thegraph.com/transfers/evm?network_id=base&startTime=1735689600&endTime=9999999999&orderBy=timestamp&orderDirection=desc&limit=10&page=1&to=0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f",
+							"protocol": "https",
+							"host": [
+								"token-api",
+								"thegraph",
+								"com"
+							],
+							"path": [
+								"transfers",
+								"evm"
+							],
+							"query": [
+								{
+									"key": "network_id",
+									"value": "base"
+								},
+								{
+									"key": "startTime",
+									"value": "1735689600"
+								},
+								{
+									"key": "endTime",
+									"value": "9999999999"
+								},
+								{
+									"key": "orderBy",
+									"value": "timestamp"
+								},
+								{
+									"key": "orderDirection",
+									"value": "desc"
+								},
+								{
+									"key": "limit",
+									"value": "10"
+								},
+								{
+									"key": "page",
+									"value": "1"
+								},
+								{
+									"key": "to",
+									"value": "0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "content-length",
+							"value": "1732"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "date",
+							"value": "Sat, 27 Sep 2025 18:13:40 GMT"
+						},
+						{
+							"key": "via",
+							"value": "1.1 Caddy"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"data\": [\n        {\n            \"block_num\": 27293977,\n            \"datetime\": \"2025-03-07 19:55:01\",\n            \"timestamp\": 1741377301,\n            \"transaction_id\": \"0x31844c45ab7e9f4c54c050a38dd93a52fd8bc615799fb8722b270b33ea69b037\",\n            \"contract\": \"0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\",\n            \"from\": \"0xd152f549545093347a162dce210e7293f1452150\",\n            \"to\": \"0x0fabd58610f3d9b1940fd6c7f4bd0d3f8c3e6e2f\",\n            \"decimals\": 18,\n            \"symbol\": \"ETH\",\n            \"value\": 0.004\n        },\n        {\n            \"block_num\": 26317726,\n            \"datetime\": \"2025-02-13 05:33:19\",\n            \"timestamp\": 1739424799,\n            \"transaction_id\": \"0x6f8e12b504ed6ddb4abdacb37ffc8a87e37e87fc242e5927cc329907fef94ce7\",\n            \"contract\": \"0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\",\n            \"from\": \"0xa857e1905fb58b3976e17dd494a61e9cee0f1d15\",\n            \"to\": \"0x0fabd58610f3d9b1940fd6c7f4bd0d3f8c3e6e2f\",\n            \"decimals\": 18,\n            \"symbol\": \"ETH\",\n            \"value\": 0.00313\n        },\n        {\n            \"block_num\": 25292711,\n            \"datetime\": \"2025-01-20 12:06:09\",\n            \"timestamp\": 1737374769,\n            \"transaction_id\": \"0x52cd928203f5fb91f8e5624272c23e6ac2bf0e820925e8dca6c31792009ead71\",\n            \"contract\": \"0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee\",\n            \"from\": \"0xeeb2ade4d5b9d0eb8d81154acd86af1a31dd0435\",\n            \"to\": \"0x0fabd58610f3d9b1940fd6c7f4bd0d3f8c3e6e2f\",\n            \"decimals\": 18,\n            \"symbol\": \"ETH\",\n            \"value\": 0.001\n        },\n        {\n            \"block_num\": 25261040,\n            \"datetime\": \"2025-01-19 18:30:27\",\n            \"timestamp\": 1737311427,\n            \"transaction_id\": \"0x61508e513b9cc11e856f6ddd597f87cc45fa4329aa4b6c59af6f8f8a9b1d2471\",\n            \"contract\": \"0x833589fcd6edb6e08f4c7c32d4f71b54bda02913\",\n            \"from\": \"0xa857e1905fb58b3976e17dd494a61e9cee0f1d15\",\n            \"to\": \"0x0fabd58610f3d9b1940fd6c7f4bd0d3f8c3e6e2f\",\n            \"decimals\": 6,\n            \"symbol\": \"USDC\",\n            \"value\": 666666670\n        }\n    ],\n    \"statistics\": {\n        \"bytes_read\": 743699905,\n        \"rows_read\": 12255053,\n        \"elapsed\": 2.171138204\n    },\n    \"pagination\": {\n        \"previous_page\": 1,\n        \"current_page\": 1,\n        \"next_page\": 1,\n        \"total_pages\": 1\n    },\n    \"results\": 4,\n    \"total_results\": 4,\n    \"request_time\": \"2025-09-27T18:13:38.459Z\",\n    \"duration_ms\": 2176\n}"
+				}
+			]
+		},
+		{
+			"name": "swaps_from",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJLTVNFUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTQ5NTU5MTAsImp0aSI6IjQ5MzBjN2E3LWE1ZDUtNGNlNi1hMDY1LWQ1ZjIwZWM4NzI4NiIsImlhdCI6MTc1ODk1NTkxMCwiaXNzIjoiZGZ1c2UuaW8iLCJzdWIiOiIwbW9zeWIzZTU1NzdhMzIxMTc2MGIiLCJ2IjoyLCJha2kiOiJjYjllNDc4NmYyNTk2MjhkNmY0MmFiMmMwOTY4NzZkZTAxNzJlMzU2MjVhNTg0YTYxM2YyNWQ2MGU0ZDc5OGRjIiwidWlkIjoiMG1vc3liM2U1NTc3YTMyMTE3NjBiIiwic3Vic3RyZWFtc19wbGFuX3RpZXIiOiJGUkVFIiwiY2ZnIjp7IlNVQlNUUkVBTVNfTUFYX1JFUVVFU1RTIjoiMiIsIlNVQlNUUkVBTVNfUEFSQUxMRUxfSk9CUyI6IjUiLCJTVUJTVFJFQU1TX1BBUkFMTEVMX1dPUktFUlMiOiI1In19.uBf7zdorCO_yTVEpujMPILy-TEUgb5cBgdRyXRhkupOKwAF83kjt3PS_u8yDpqXTxlMhvRJQ4jphnZfGdsLhHg"
+					}
+				],
+				"url": {
+					"raw": "https://token-api.thegraph.com/swaps/evm?network_id=base&sender=0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f&startTime=1735689600&endTime=9999999999&orderBy=timestamp&orderDirection=desc&limit=10&page=1",
+					"protocol": "https",
+					"host": [
+						"token-api",
+						"thegraph",
+						"com"
+					],
+					"path": [
+						"swaps",
+						"evm"
+					],
+					"query": [
+						{
+							"key": "network_id",
+							"value": "base"
+						},
+						{
+							"key": "sender",
+							"value": "0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f"
+						},
+						{
+							"key": "startTime",
+							"value": "1735689600"
+						},
+						{
+							"key": "endTime",
+							"value": "9999999999"
+						},
+						{
+							"key": "orderBy",
+							"value": "timestamp"
+						},
+						{
+							"key": "orderDirection",
+							"value": "desc"
+						},
+						{
+							"key": "limit",
+							"value": "10"
+						},
+						{
+							"key": "page",
+							"value": "1"
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "swaps_from",
+					"originalRequest": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJLTVNFUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTQ5NTU5MTAsImp0aSI6IjQ5MzBjN2E3LWE1ZDUtNGNlNi1hMDY1LWQ1ZjIwZWM4NzI4NiIsImlhdCI6MTc1ODk1NTkxMCwiaXNzIjoiZGZ1c2UuaW8iLCJzdWIiOiIwbW9zeWIzZTU1NzdhMzIxMTc2MGIiLCJ2IjoyLCJha2kiOiJjYjllNDc4NmYyNTk2MjhkNmY0MmFiMmMwOTY4NzZkZTAxNzJlMzU2MjVhNTg0YTYxM2YyNWQ2MGU0ZDc5OGRjIiwidWlkIjoiMG1vc3liM2U1NTc3YTMyMTE3NjBiIiwic3Vic3RyZWFtc19wbGFuX3RpZXIiOiJGUkVFIiwiY2ZnIjp7IlNVQlNUUkVBTVNfTUFYX1JFUVVFU1RTIjoiMiIsIlNVQlNUUkVBTVNfUEFSQUxMRUxfSk9CUyI6IjUiLCJTVUJTVFJFQU1TX1BBUkFMTEVMX1dPUktFUlMiOiI1In19.uBf7zdorCO_yTVEpujMPILy-TEUgb5cBgdRyXRhkupOKwAF83kjt3PS_u8yDpqXTxlMhvRJQ4jphnZfGdsLhHg"
+							}
+						],
+						"url": {
+							"raw": "https://token-api.thegraph.com/swaps/evm?network_id=base&sender=0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f&startTime=1735689600&endTime=9999999999&orderBy=timestamp&orderDirection=desc&limit=10&page=1",
+							"protocol": "https",
+							"host": [
+								"token-api",
+								"thegraph",
+								"com"
+							],
+							"path": [
+								"swaps",
+								"evm"
+							],
+							"query": [
+								{
+									"key": "network_id",
+									"value": "base"
+								},
+								{
+									"key": "sender",
+									"value": "0x0Fabd58610f3d9B1940fd6c7F4bd0D3F8C3e6E2f"
+								},
+								{
+									"key": "startTime",
+									"value": "1735689600"
+								},
+								{
+									"key": "endTime",
+									"value": "9999999999"
+								},
+								{
+									"key": "orderBy",
+									"value": "timestamp"
+								},
+								{
+									"key": "orderDirection",
+									"value": "desc"
+								},
+								{
+									"key": "limit",
+									"value": "10"
+								},
+								{
+									"key": "page",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "content-length",
+							"value": "237"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "date",
+							"value": "Sat, 27 Sep 2025 18:13:27 GMT"
+						},
+						{
+							"key": "via",
+							"value": "1.1 Caddy"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"data\": [],\n    \"statistics\": {\n        \"bytes_read\": 0,\n        \"rows_read\": 0,\n        \"elapsed\": 0\n    },\n    \"pagination\": {\n        \"previous_page\": 1,\n        \"current_page\": 1,\n        \"next_page\": 1,\n        \"total_pages\": 1\n    },\n    \"results\": 0,\n    \"total_results\": 0,\n    \"request_time\": \"2025-09-27T18:13:28.184Z\",\n    \"duration_ms\": 319\n}"
+				}
+			]
+		},
+		{
+			"name": "nft-activities",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Authorization",
+						"value": "Bearer eyJhbGciOiJLTVNFUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTQ5NTU5MTAsImp0aSI6IjQ5MzBjN2E3LWE1ZDUtNGNlNi1hMDY1LWQ1ZjIwZWM4NzI4NiIsImlhdCI6MTc1ODk1NTkxMCwiaXNzIjoiZGZ1c2UuaW8iLCJzdWIiOiIwbW9zeWIzZTU1NzdhMzIxMTc2MGIiLCJ2IjoyLCJha2kiOiJjYjllNDc4NmYyNTk2MjhkNmY0MmFiMmMwOTY4NzZkZTAxNzJlMzU2MjVhNTg0YTYxM2YyNWQ2MGU0ZDc5OGRjIiwidWlkIjoiMG1vc3liM2U1NTc3YTMyMTE3NjBiIiwic3Vic3RyZWFtc19wbGFuX3RpZXIiOiJGUkVFIiwiY2ZnIjp7IlNVQlNUUkVBTVNfTUFYX1JFUVVFU1RTIjoiMiIsIlNVQlNUUkVBTVNfUEFSQUxMRUxfSk9CUyI6IjUiLCJTVUJTVFJFQU1TX1BBUkFMTEVMX1dPUktFUlMiOiI1In19.uBf7zdorCO_yTVEpujMPILy-TEUgb5cBgdRyXRhkupOKwAF83kjt3PS_u8yDpqXTxlMhvRJQ4jphnZfGdsLhHg"
+					}
+				],
+				"url": {
+					"raw": "https://token-api.thegraph.com/nft/activities/evm?network_id=base&startTime=1735689600&endTime=9999999999&orderBy=timestamp&orderDirection=desc&limit=10&page=1",
+					"protocol": "https",
+					"host": [
+						"token-api",
+						"thegraph",
+						"com"
+					],
+					"path": [
+						"nft",
+						"activities",
+						"evm"
+					],
+					"query": [
+						{
+							"key": "network_id",
+							"value": "base"
+						},
+						{
+							"key": "startTime",
+							"value": "1735689600"
+						},
+						{
+							"key": "endTime",
+							"value": "9999999999"
+						},
+						{
+							"key": "orderBy",
+							"value": "timestamp"
+						},
+						{
+							"key": "orderDirection",
+							"value": "desc"
+						},
+						{
+							"key": "limit",
+							"value": "10"
+						},
+						{
+							"key": "page",
+							"value": "1"
+						}
+					]
+				},
+				"description": "Generated from cURL: curl --request GET \\\n  --url 'https://token-api.thegraph.com/nft/activities/evm?network_id=base&startTime=1735689600&endTime=9999999999&orderBy=timestamp&orderDirection=desc&limit=10&page=1' \\\n  --header 'Authorization: Bearer eyJhbGciOiJLTVNFUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTQ5NTU5MTAsImp0aSI6IjQ5MzBjN2E3LWE1ZDUtNGNlNi1hMDY1LWQ1ZjIwZWM4NzI4NiIsImlhdCI6MTc1ODk1NTkxMCwiaXNzIjoiZGZ1c2UuaW8iLCJzdWIiOiIwbW9zeWIzZTU1NzdhMzIxMTc2MGIiLCJ2IjoyLCJha2kiOiJjYjllNDc4NmYyNTk2MjhkNmY0MmFiMmMwOTY4NzZkZTAxNzJlMzU2MjVhNTg0YTYxM2YyNWQ2MGU0ZDc5OGRjIiwidWlkIjoiMG1vc3liM2U1NTc3YTMyMTE3NjBiIiwic3Vic3RyZWFtc19wbGFuX3RpZXIiOiJGUkVFIiwiY2ZnIjp7IlNVQlNUUkVBTVNfTUFYX1JFUVVFU1RTIjoiMiIsIlNVQlNUUkVBTVNfUEFSQUxMRUxfSk9CUyI6IjUiLCJTVUJTVFJFQU1TX1BBUkFMTEVMX1dPUktFUlMiOiI1In19.uBf7zdorCO_yTVEpujMPILy-TEUgb5cBgdRyXRhkupOKwAF83kjt3PS_u8yDpqXTxlMhvRJQ4jphnZfGdsLhHg'"
+			},
+			"response": [
+				{
+					"name": "nft-activities",
+					"originalRequest": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJLTVNFUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTQ5NTU5MTAsImp0aSI6IjQ5MzBjN2E3LWE1ZDUtNGNlNi1hMDY1LWQ1ZjIwZWM4NzI4NiIsImlhdCI6MTc1ODk1NTkxMCwiaXNzIjoiZGZ1c2UuaW8iLCJzdWIiOiIwbW9zeWIzZTU1NzdhMzIxMTc2MGIiLCJ2IjoyLCJha2kiOiJjYjllNDc4NmYyNTk2MjhkNmY0MmFiMmMwOTY4NzZkZTAxNzJlMzU2MjVhNTg0YTYxM2YyNWQ2MGU0ZDc5OGRjIiwidWlkIjoiMG1vc3liM2U1NTc3YTMyMTE3NjBiIiwic3Vic3RyZWFtc19wbGFuX3RpZXIiOiJGUkVFIiwiY2ZnIjp7IlNVQlNUUkVBTVNfTUFYX1JFUVVFU1RTIjoiMiIsIlNVQlNUUkVBTVNfUEFSQUxMRUxfSk9CUyI6IjUiLCJTVUJTVFJFQU1TX1BBUkFMTEVMX1dPUktFUlMiOiI1In19.uBf7zdorCO_yTVEpujMPILy-TEUgb5cBgdRyXRhkupOKwAF83kjt3PS_u8yDpqXTxlMhvRJQ4jphnZfGdsLhHg"
+							}
+						],
+						"url": {
+							"raw": "https://token-api.thegraph.com/nft/activities/evm?network_id=base&startTime=1735689600&endTime=9999999999&orderBy=timestamp&orderDirection=desc&limit=10&page=1",
+							"protocol": "https",
+							"host": [
+								"token-api",
+								"thegraph",
+								"com"
+							],
+							"path": [
+								"nft",
+								"activities",
+								"evm"
+							],
+							"query": [
+								{
+									"key": "network_id",
+									"value": "base"
+								},
+								{
+									"key": "startTime",
+									"value": "1735689600"
+								},
+								{
+									"key": "endTime",
+									"value": "9999999999"
+								},
+								{
+									"key": "orderBy",
+									"value": "timestamp"
+								},
+								{
+									"key": "orderDirection",
+									"value": "desc"
+								},
+								{
+									"key": "limit",
+									"value": "10"
+								},
+								{
+									"key": "page",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "content-length",
+							"value": "5251"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "date",
+							"value": "Sat, 27 Sep 2025 11:28:41 GMT"
+						},
+						{
+							"key": "via",
+							"value": "1.1 Caddy"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"data\": [\n        {\n            \"@type\": \"TRANSFER\",\n            \"block_num\": 36091582,\n            \"block_hash\": \"0x37469b0e07390494a9829d93c8468314f784a779084ba666f0a4cb2c085948ce\",\n            \"timestamp\": \"2025-09-27 11:28:31\",\n            \"tx_hash\": \"0x15090688b80278b0330a9b019f29e2a774cbee0ac8858bb3256bd6aef81268d3\",\n            \"token_standard\": \"ERC721\",\n            \"contract\": \"0x827922686190790b37229fd06084350e74485b72\",\n            \"name\": \"\",\n            \"symbol\": \"\",\n            \"from\": \"0xa1f15248ee6f2363a290ae32410fe63800bb7b07\",\n            \"to\": \"0x45c6e6a47a711b14d8357d5243f46704904578e3\",\n            \"token_id\": \"26694434\",\n            \"amount\": 1,\n            \"transfer_type\": \"Single\"\n        },\n        {\n            \"@type\": \"TRANSFER\",\n            \"block_num\": 36091582,\n            \"block_hash\": \"0x37469b0e07390494a9829d93c8468314f784a779084ba666f0a4cb2c085948ce\",\n            \"timestamp\": \"2025-09-27 11:28:31\",\n            \"tx_hash\": \"0xfa62b9aa46d27f2caab3a0c43e67562881abe26c23ecf6e1a28d9ee1ef2b110e\",\n            \"token_standard\": \"ERC721\",\n            \"contract\": \"0x827922686190790b37229fd06084350e74485b72\",\n            \"name\": \"\",\n            \"symbol\": \"\",\n            \"from\": \"0xcd5ac2102737cb11c035e4d1db7ea659c06e66a7\",\n            \"to\": \"0xc2e94b700ada596bf431fc10558ba7ab0c639914\",\n            \"token_id\": \"26999667\",\n            \"amount\": 1,\n            \"transfer_type\": \"Single\"\n        },\n        {\n            \"@type\": \"MINT\",\n            \"block_num\": 36091582,\n            \"block_hash\": \"0x37469b0e07390494a9829d93c8468314f784a779084ba666f0a4cb2c085948ce\",\n            \"timestamp\": \"2025-09-27 11:28:31\",\n            \"tx_hash\": \"0xfa62b9aa46d27f2caab3a0c43e67562881abe26c23ecf6e1a28d9ee1ef2b110e\",\n            \"token_standard\": \"ERC721\",\n            \"contract\": \"0x827922686190790b37229fd06084350e74485b72\",\n            \"name\": \"\",\n            \"symbol\": \"\",\n            \"from\": \"0x0000000000000000000000000000000000000000\",\n            \"to\": \"0xcd5ac2102737cb11c035e4d1db7ea659c06e66a7\",\n            \"token_id\": \"26999667\",\n            \"amount\": 1,\n            \"transfer_type\": \"Single\"\n        },\n        {\n            \"@type\": \"TRANSFER\",\n            \"block_num\": 36091582,\n            \"block_hash\": \"0x37469b0e07390494a9829d93c8468314f784a779084ba666f0a4cb2c085948ce\",\n            \"timestamp\": \"2025-09-27 11:28:31\",\n            \"tx_hash\": \"0xcf5042e0a4b802b6703b431d8007eae8b4cd0159f695eaeb0ca1b5fec621beeb\",\n            \"token_standard\": \"ERC721\",\n            \"contract\": \"0x827922686190790b37229fd06084350e74485b72\",\n            \"name\": \"\",\n            \"symbol\": \"\",\n            \"from\": \"0xcd5ac2102737cb11c035e4d1db7ea659c06e66a7\",\n            \"to\": \"0x46060ddad805a2783dff4a536aa774da5a3eac89\",\n            \"token_id\": \"26999666\",\n            \"amount\": 1,\n            \"transfer_type\": \"Single\"\n        },\n        {\n            \"@type\": \"MINT\",\n            \"block_num\": 36091582,\n            \"block_hash\": \"0x37469b0e07390494a9829d93c8468314f784a779084ba666f0a4cb2c085948ce\",\n            \"timestamp\": \"2025-09-27 11:28:31\",\n            \"tx_hash\": \"0xcf5042e0a4b802b6703b431d8007eae8b4cd0159f695eaeb0ca1b5fec621beeb\",\n            \"token_standard\": \"ERC721\",\n            \"contract\": \"0x827922686190790b37229fd06084350e74485b72\",\n            \"name\": \"\",\n            \"symbol\": \"\",\n            \"from\": \"0x0000000000000000000000000000000000000000\",\n            \"to\": \"0xcd5ac2102737cb11c035e4d1db7ea659c06e66a7\",\n            \"token_id\": \"26999666\",\n            \"amount\": 1,\n            \"transfer_type\": \"Single\"\n        },\n        {\n            \"@type\": \"TRANSFER\",\n            \"block_num\": 36091582,\n            \"block_hash\": \"0x37469b0e07390494a9829d93c8468314f784a779084ba666f0a4cb2c085948ce\",\n            \"timestamp\": \"2025-09-27 11:28:31\",\n            \"tx_hash\": \"0xf6ee87cf5b8c1d20fb013c683580fbce954d5f5e62142f203a68eac0ba28385b\",\n            \"token_standard\": \"ERC721\",\n            \"contract\": \"0x827922686190790b37229fd06084350e74485b72\",\n            \"name\": \"\",\n            \"symbol\": \"\",\n            \"from\": \"0x9cabe00d0325ff1e8bae816ae18632c1c987582b\",\n            \"to\": \"0x2b74b62c564456c48055bd515a62594742b3f545\",\n            \"token_id\": \"12767387\",\n            \"amount\": 1,\n            \"transfer_type\": \"Single\"\n        },\n        {\n            \"@type\": \"TRANSFER\",\n            \"block_num\": 36091582,\n            \"block_hash\": \"0x37469b0e07390494a9829d93c8468314f784a779084ba666f0a4cb2c085948ce\",\n            \"timestamp\": \"2025-09-27 11:28:31\",\n            \"tx_hash\": \"0x70f3f70e865185a40edca1b616f84e3c7df31e294e38ee0eb7a8b9144e184893\",\n            \"token_standard\": \"ERC721\",\n            \"contract\": \"0xb867782be7fbcf24b37e33682009946468b5fc30\",\n            \"name\": \"\",\n            \"symbol\": \"\",\n            \"from\": \"0x7442cca6ce30245cd3b6a547b44376e01b91f34a\",\n            \"to\": \"0x32a5c97c5c48719680d65808b32959330cbd41ab\",\n            \"token_id\": \"1645\",\n            \"amount\": 1,\n            \"transfer_type\": \"Single\"\n        },\n        {\n            \"@type\": \"TRANSFER\",\n            \"block_num\": 36091582,\n            \"block_hash\": \"0x37469b0e07390494a9829d93c8468314f784a779084ba666f0a4cb2c085948ce\",\n            \"timestamp\": \"2025-09-27 11:28:31\",\n            \"tx_hash\": \"0x12b865dc64ae9a36cc41014d976ee19d7228b6765fe523e40d0143b9c7b1b12c\",\n            \"token_standard\": \"ERC721\",\n            \"contract\": \"0x827922686190790b37229fd06084350e74485b72\",\n            \"name\": \"\",\n            \"symbol\": \"\",\n            \"from\": \"0xc667a5954ec53607cf4cd1274ee2eaecbe7cedaf\",\n            \"to\": \"0xf33a96b5932d9e9b9a0eda447abd8c9d48d2e0c8\",\n            \"token_id\": \"26999665\",\n            \"amount\": 1,\n            \"transfer_type\": \"Single\"\n        },\n        {\n            \"@type\": \"MINT\",\n            \"block_num\": 36091582,\n            \"block_hash\": \"0x37469b0e07390494a9829d93c8468314f784a779084ba666f0a4cb2c085948ce\",\n            \"timestamp\": \"2025-09-27 11:28:31\",\n            \"tx_hash\": \"0x12b865dc64ae9a36cc41014d976ee19d7228b6765fe523e40d0143b9c7b1b12c\",\n            \"token_standard\": \"ERC721\",\n            \"contract\": \"0x827922686190790b37229fd06084350e74485b72\",\n            \"name\": \"\",\n            \"symbol\": \"\",\n            \"from\": \"0x0000000000000000000000000000000000000000\",\n            \"to\": \"0xc667a5954ec53607cf4cd1274ee2eaecbe7cedaf\",\n            \"token_id\": \"26999665\",\n            \"amount\": 1,\n            \"transfer_type\": \"Single\"\n        },\n        {\n            \"@type\": \"BURN\",\n            \"block_num\": 36091582,\n            \"block_hash\": \"0x37469b0e07390494a9829d93c8468314f784a779084ba666f0a4cb2c085948ce\",\n            \"timestamp\": \"2025-09-27 11:28:31\",\n            \"tx_hash\": \"0x16d6917684768b8d56d22beb9590da70731f91ad0a53d29c7a49095b2de28a3f\",\n            \"token_standard\": \"ERC721\",\n            \"contract\": \"0xc1403a5571ef68473e141161e6be8134df251031\",\n            \"name\": \"\",\n            \"symbol\": \"\",\n            \"from\": \"0xbfd16cf0dd9f33fdc1ca5c964459d9edd47be643\",\n            \"to\": \"0x0000000000000000000000000000000000000000\",\n            \"token_id\": \"49491\",\n            \"amount\": 1,\n            \"transfer_type\": \"Single\"\n        }\n    ],\n    \"statistics\": {\n        \"bytes_read\": 407913870,\n        \"rows_read\": 7762023,\n        \"elapsed\": 0.136277189\n    },\n    \"pagination\": {\n        \"previous_page\": 1,\n        \"current_page\": 1,\n        \"next_page\": 2,\n        \"total_pages\": 51\n    },\n    \"results\": 10,\n    \"total_results\": 510,\n    \"request_time\": \"2025-09-27T11:28:41.297Z\",\n    \"duration_ms\": 146\n}"
+				}
+			]
+		}
+	]
+}
